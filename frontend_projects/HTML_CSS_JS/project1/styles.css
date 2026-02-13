@@ -1,0 +1,31 @@
+html, body {
+    box-sizing: border-box;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+main {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 100%;
+    height: 100%;
+    background-color: red; /* #a8d3d7; */
+    border: black;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+.btn {
+    cursor: pointer;
+
+    background-color: white;
+    border-radius: 10%;
+    padding: 2px 15px;
+
+    border: 1px solid black;
+}
